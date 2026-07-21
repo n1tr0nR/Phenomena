@@ -1,0 +1,18 @@
+{
+  "bloom_loop": {
+    "sounds": [
+      "phenomena:bloom_ambiance"
+    ]
+  },
+  "bloom_mood": {
+    "sounds": [
+      "phenomena:bloom_mood",
+      "phenomena:bloom_mood_1"
+    ]
+  },
+  "entropy_throw": {
+    "sounds": [
+      "phenomena:entropy_throw"
+    ]
+  }
+}

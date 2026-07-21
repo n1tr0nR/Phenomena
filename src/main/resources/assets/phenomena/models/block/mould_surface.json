@@ -1,0 +1,12 @@
+{
+	"parent": "block/cube",
+	"textures": {
+		"particle": "phenomena:block/mildew",
+		"down": "phenomena:block/mildew",
+		"up": "phenomena:block/mould",
+		"north": "phenomena:block/mould_side",
+		"south": "phenomena:block/mould_side",
+		"east": "phenomena:block/mould_side",
+		"west": "phenomena:block/mould_side"
+	}
+}
